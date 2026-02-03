@@ -1,0 +1,15 @@
+# Dependências
+node_modules/
+npm-debug.log*
+
+# Variáveis de ambiente
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
